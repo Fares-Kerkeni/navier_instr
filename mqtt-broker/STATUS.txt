@@ -1,0 +1,41 @@
+============================================================
+STATUT DE L'INSTALLATION MOSQUITTO
+============================================================
+
+Installation en cours via Homebrew...
+
+L'installation de Mosquitto prend du temps car Homebrew compile
+les dépendances (cmake, python@3.14, sphinx, etc.).
+
+ESTIMATION: 10-20 minutes
+
+Pour vérifier si l'installation est terminée:
+  brew list | grep mosquitto
+
+Une fois terminée, vous verrez "mosquitto" dans la liste.
+
+============================================================
+OPTIONS TEMPORAIRES EN ATTENDANT
+============================================================
+
+Option 1: Attendre la fin de l'installation Homebrew (recommandé)
+  - Plus stable
+  - Meilleure compatibilité
+
+Option 2: Démarrer Docker Desktop et utiliser eclipse-mosquitto
+  - Ouvrir Docker Desktop
+  - Puis lancer: docker run -d --rm --name cloudcode-mosquitto -p 1883:1883 eclipse-mosquitto:2
+
+Option 3: Télécharger le binaire Mosquitto directement
+  - https://mosquitto.org/download/
+
+============================================================
+PROCHAINES ÉTAPES
+============================================================
+
+Une fois Mosquitto installé:
+1. Lancer: npm run dev
+2. Dans un autre terminal: cd mqtt-broker && python3 test_device.py
+3. Voir l'appareil "test" apparaître dans CloudCode
+
+============================================================

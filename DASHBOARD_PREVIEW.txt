@@ -1,0 +1,174 @@
+╔═══════════════════════════════════════════════════════════════════╗
+║              🎨 CLOUD CODE - NOUVEAU DASHBOARD 🎨                 ║
+║                   Dashboard Interactif Complet                    ║
+╚═══════════════════════════════════════════════════════════════════╝
+
+┌─────────────────────────────────────────────────────────────────┐
+│                    📊 STATISTIQUES EN TEMPS RÉEL                 │
+└─────────────────────────────────────────────────────────────────┘
+
+┏━━━━━━━━━━━━━┓  ┏━━━━━━━━━━━━━┓  ┏━━━━━━━━━━━━━┓  ┏━━━━━━━━━━━━━┓
+┃  ACTIFS     ┃  ┃ HORS LIGNE  ┃  ┃ MAINTENANCE ┃  ┃  MESURES    ┃
+┃             ┃  ┃             ┃  ┃             ┃  ┃             ┃
+┃     3       ┃  ┃      1      ┃  ┃      1      ┃  ┃    125      ┃
+┃             ┃  ┃             ┃  ┃             ┃  ┃             ┃
+┃  🟢 60%     ┃  ┃  ⚪ 20%     ┃  ┃  🟠 20%     ┃  ┃  📊 24h     ┃
+┗━━━━━━━━━━━━━┛  ┗━━━━━━━━━━━━━┛  ┗━━━━━━━━━━━━━┛  ┗━━━━━━━━━━━━━┛
+
+┌─────────────────────────────────────────────────────────────────┐
+│                      🗺️  CARTE INTERACTIVE                       │
+└─────────────────────────────────────────────────────────────────┘
+
+                         ╔════════════════╗
+                         ║   FRANCE 🇫🇷    ║
+                         ║                ║
+    Paris 🟢            ║    🟢           ║
+                         ║        🟢      ║   Nice 🟢
+                         ║                ║
+    Lyon 🟢             ║  🔧            ║
+                         ║      ⚪        ║   Toulouse ⚪
+    Marseille 🔧        ║                ║
+                         ╚════════════════╝
+
+    🟢 Actif    ⚪ Hors ligne    🔧 Maintenance    🔴 Erreur
+
+    📍 5 appareils localisés sur la carte
+    ��️  Cliquez sur un marqueur pour voir les détails
+
+┌─────────────────────────────────────────────────────────────────┐
+│                    📈 GRAPHIQUES DES MESURES                     │
+└─────────────────────────────────────────────────────────────────┘
+
+    Température (°C) ────  Pression (hPa) ────  Débit (L/min) ────
+
+    25°C │                      ╱╲              ╱╲
+         │        ╱╲           ╱  ╲            ╱  ╲
+    20°C │    ╱╲ ╱  ╲      ╱╲╱    ╲      ╱╲  ╱    ╲
+         │  ╱   ╲    ╲    ╱        ╲╲   ╱  ╲╱      ╲
+    15°C │╱            ╲  ╱          ╲╲╱
+         └──────────────────────────────────────────────────
+          0h    6h    12h   18h   24h
+
+    🔴 Température    🔵 Pression    🟢 Débit
+
+┌─────────────────────────────────────────────────────────────────┐
+│                      📱 LISTE DES APPAREILS                      │
+└─────────────────────────────────────────────────────────────────┘
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ 📱 Appareil Paris 01        🟢 Actif                          ┃
+┃    N° SN-2024-001          📍 Paris, France                  ┃
+┃                            🔋 87%        🕒 Il y a 2 min     ┃
+┣━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┫
+┃ 📱 Appareil Lyon 02         🟢 Actif                          ┃
+┃    N° SN-2024-002          📍 Lyon, France                   ┃
+┃                            🔋 92%        🕒 Il y a 15 min    ┃
+┣━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┫
+┃ 📱 Appareil Marseille 03    🟠 Maintenance                    ┃
+┃    N° SN-2024-003          📍 Marseille, France             ┃
+┃                            🔋 45%        🕒 Il y a 1h        ┃
+┣━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┫
+┃ 📱 Appareil Toulouse 04     ⚪ Hors ligne                     ┃
+┃    N° SN-2024-004          📍 Toulouse, France              ┃
+┃                            🔋 12%        🕒 Il y a 1 jour    ┃
+┣━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┫
+┃ 📱 Appareil Nice 05         🟢 Actif                          ┃
+┃    N° SN-2024-005          📍 Nice, France                   ┃
+┃                            🔋 78%        🕒 Il y a 10 min    ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+
+┌─────────────────────────────────────────────────────────────────┐
+│                      📋 ACTIVITÉ RÉCENTE                         │
+└─────────────────────────────────────────────────────────────────┘
+
+    🟢  Appareil Paris 01        Échantillonnage terminé
+         Il y a 2 minutes
+
+    🔵  Appareil Lyon 02         Données transmises
+         Il y a 15 minutes
+
+    🟠  Appareil Marseille 03    Maintenance planifiée
+         Il y a 1 heure
+
+    🟢  Appareil Nice 05         Calibration effectuée
+         Il y a 2 heures
+
+    🔴  Appareil Toulouse 04     Connexion perdue
+         Il y a 1 jour
+
+┌─────────────────────────────────────────────────────────────────┐
+│                    ✨ FONCTIONNALITÉS CLÉS                       │
+└─────────────────────────────────────────────────────────────────┘
+
+✅ Carte interactive avec marqueurs personnalisés
+✅ Graphiques en temps réel (température, pression, débit)
+✅ Liste détaillée des appareils avec statuts
+✅ Statistiques en direct
+✅ Activité récente avec timeline
+✅ Design moderne et responsive
+✅ 5 appareils de test pré-configurés
+✅ Données de démonstration sur 24h
+
+┌─────────────────────────────────────────────────────────────────┐
+│                      🚀 COMMENT L'UTILISER                       │
+└─────────────────────────────────────────────────────────────────┘
+
+1️⃣  INSTALLER LES DÉPENDANCES
+    └─ sudo chown -R $(whoami) ~/.npm
+    └─ npm install
+
+2️⃣  DÉMARRER L'APPLICATION
+    └─ npm run dev
+
+3️⃣  OUVRIR LE NAVIGATEUR
+    └─ http://localhost:3000
+
+4️⃣  SE CONNECTER
+    └─ Créer un utilisateur dans Supabase
+    └─ Se connecter sur l'app
+
+5️⃣  EXPLORER LE DASHBOARD
+    └─ Voir la carte avec les 5 appareils
+    └─ Cliquer sur les marqueurs
+    └─ Explorer les graphiques
+    └─ Consulter la liste
+
+┌─────────────────────────────────────────────────────────────────┐
+│                      🎨 TECHNOLOGIES UTILISÉES                   │
+└─────────────────────────────────────────────────────────────────┘
+
+🗺️  Leaflet & React-Leaflet    - Carte interactive OpenStreetMap
+📊 Recharts                     - Graphiques responsive
+⚛️  React 19 + Next.js 15       - Framework moderne
+🎨 TailwindCSS                  - Design utility-first
+🔷 TypeScript                   - Typage statique
+
+┌─────────────────────────────────────────────────────────────────┐
+│                      📁 FICHIERS CRÉÉS                           │
+└─────────────────────────────────────────────────────────────────┘
+
+📄 components/dashboard/device-map.tsx      - Carte interactive
+📄 components/dashboard/device-chart.tsx    - Graphiques
+📄 components/dashboard/device-list.tsx     - Liste appareils
+📄 components/dashboard/dashboard-content.tsx - Dashboard complet
+📄 app/globals.css                          - Styles (avec Leaflet)
+📄 DASHBOARD_GUIDE.md                       - Ce guide
+
+┌─────────────────────────────────────────────────────────────────┐
+│                    📚 DOCUMENTATION                              │
+└─────────────────────────────────────────────────────────────────┘
+
+📖 DASHBOARD_GUIDE.md  - Guide complet du dashboard
+📖 START_HERE.md       - Démarrage rapide
+📖 README.md           - Documentation principale
+
+┌─────────────────────────────────────────────────────────────────┐
+│                  🎉 PROFITEZ DU DASHBOARD ! 🎉                   │
+└─────────────────────────────────────────────────────────────────┘
+
+        Votre dashboard Cloud Code est prêt !
+        Toutes les fonctionnalités sont opérationnelles
+        avec des données de test pour la démonstration.
+
+    👉 Suivez DASHBOARD_GUIDE.md pour plus d'informations
+
