@@ -1,0 +1,40 @@
+services:
+  # Application Next.js
+  nextjs:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: cloudcode-nextjs
+    restart: always
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production
+      - NEXT_PUBLIC_SUPABASE_URL=${NEXT_PUBLIC_SUPABASE_URL}
+      - NEXT_PUBLIC_SUPABASE_ANON_KEY=${NEXT_PUBLIC_SUPABASE_ANON_KEY}
+      - SUPABASE_SERVICE_ROLE_KEY=${SUPABASE_SERVICE_ROLE_KEY}
+      - NEXT_PUBLIC_APP_URL=${NEXT_PUBLIC_APP_URL}
+      - MQTT_BROKER_URL=mqtt://mqtt-broker:1883
+    depends_on:
+      - mqtt-broker
+    networks:
+      - cloudcode-network
+
+  # MQTT Broker
+  mqtt-broker:
+    build:
+      context: .
+      dockerfile: Dockerfile.mqtt
+    container_name: cloudcode-mqtt
+    restart: always
+    ports:
+      - "1883:1883"
+    environment:
+      - NEXT_PUBLIC_SUPABASE_URL=${NEXT_PUBLIC_SUPABASE_URL}
+      - SUPABASE_SERVICE_ROLE_KEY=${SUPABASE_SERVICE_ROLE_KEY}
+    networks:
+      - cloudcode-network
+
+networks:
+  cloudcode-network:
+    driver: bridge

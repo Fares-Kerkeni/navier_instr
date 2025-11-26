@@ -1,0 +1,20 @@
+# Dockerfile pour le MQTT Broker
+
+FROM node:20-alpine
+
+WORKDIR /app
+
+# Créer un package.json minimal pour le broker
+RUN echo '{"name":"mqtt-broker","version":"1.0.0","main":"broker.js"}' > package.json
+
+# Installer uniquement les dépendances nécessaires au broker
+RUN npm install aedes @supabase/supabase-js dotenv --legacy-peer-deps
+
+# Copier le broker
+COPY mqtt-broker/broker.js ./broker.js
+
+# Port MQTT
+EXPOSE 1883
+
+# Démarrage du broker
+CMD ["node", "broker.js"]

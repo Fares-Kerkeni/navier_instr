@@ -1,0 +1,39 @@
+# Dépendances
+node_modules
+npm-debug.log
+
+# Build local
+.next
+out
+
+# Environnement
+.env
+.env.local
+.env*.local
+
+# IDE
+.idea
+.vscode
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Git
+.git
+.gitignore
+
+# Documentation
+*.md
+docs/
+
+# Tests
+__tests__
+*.test.js
+*.spec.js
+
+# Fichiers temporaires
+*.log
+*.tmp
